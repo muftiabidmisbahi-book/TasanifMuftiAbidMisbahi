@@ -1,1 +1,104 @@
 
+
+{
+  "books": [
+    {
+      "id": "book_ghaus_azam",
+      "title": "ثناے غوث اعظم بزبان مجدد اعظم",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/Sanaye.Ghause.azam.page.creat1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_tajalliyat",
+      "title": "تجلیات مولانامحمد یونس رضوی",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/Tazalyate.Maulana.Yunus.Finel.book1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_khwaja",
+      "title": "ثناے حضرت خواجہ بزبان امام احمدرضا",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/sanaye.khwaja1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_imam_ahmad_raza",
+      "title": "وظائف امام احمد رضا",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/wazaife.imama.ahmad.raza1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_maqam_ghaus",
+      "title": "مقام غوث اعظم اور امام احمد رضا",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/Maqame.Gause.Azam.badi.size1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_hujjatul_islam",
+      "title": "جہان حجۃ الاسلام(اپڈیٹ)",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/jahane.Hujjt.ul.islam.1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_mufti_e_azam",
+      "title": "مفتی اعظم کی استقامت و کرامت",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/mufti.e.azam.ki.istiqamat.o.karamat1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_allama_azhri",
+      "title": "حیات علامہ ازہری حیات و شخصیت",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/AZHARI.MIYAN1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_mushkil_kusha",
+      "title": "مشکل کشا نمازیں",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/mushkil.kusha.namze1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_malikul_ulama",
+      "title": "علامہ ملک العلماءحیات و خدمات",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/Malikul.ulma.1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_sibtain_raza",
+      "title": "حیات علامہ سبطین رضابریلوی",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/hayate.allam.sibtain.raza.file1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_burhan_millat",
+      "title": "جہان برہان ملت",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/burhan.s.file1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "book_anwar_chahal",
+      "title": "انوار چہل حدیث",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/Anware.Chahal.Hadees1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    },
+    {
+      "id": "sadru-shariya",
+      "title": "صدر الشریعہ عبقری شخصیت",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/sadu.shriya.aqbri.shakhsiyat.1.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+    }
+  ]
+}
