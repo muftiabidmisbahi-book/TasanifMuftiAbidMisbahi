@@ -94,6 +94,13 @@
       "category": "All Books"
     },
     {
+      "id": "namuse risalt",
+      "title": " تحفظِ ناموسِ رسالت",
+      "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/default.pdf",
+      "lang": "urdu",
+      "category": "All Books"
+      },
+    {
       "id": "sadru-shariya",
       "title": "صدر الشریعہ عبقری شخصیت",
       "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/sadu.shriya.aqbri.shakhsiyat.1.pdf",
