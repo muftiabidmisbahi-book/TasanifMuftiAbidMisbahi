@@ -99,6 +99,13 @@
       "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/sadu.shriya.aqbri.shakhsiyat.1.pdf",
       "lang": "urdu",
       "category": "All Books"
-    }
+    },
+{
+  "id": "test_new_book",
+  "title": "ٹیسٹ نئی کتاب",
+  "pdfUrl": "https://github.com/muftiabidmisbahi-book/TasanifMuftiAbidMisbahi/releases/download/v1.0/sadu.shriya.aqbri.shakhsiyat.1.pdf",
+  "lang": "urdu",
+  "category": "All Books"
+}
   ]
 }
